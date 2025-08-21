@@ -22,16 +22,6 @@ A modern, responsive, and fully customizable portfolio built with **Next.js**, *
 
 ---
 
-## 📂 Project Structure  
-
-.
-├── public/ # Static assets (images, SVGs)
-├── components/ # Reusable UI components
-├── data/ # Portfolio data (navItems, projects, etc.)
-├── pages/ # Next.js pages
-└── styles/ # Global styles
----
-
 ## ⚡ Sections  
 - **Hero** – Brief introduction and call-to-action  
 - **About** – Skills and blockchain expertise  
